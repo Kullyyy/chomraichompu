@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>มีใจก็ลองเปิดดูวววว</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="soundToggle" class="sound-toggle" type="button" aria-label="เปิดหรือปิดเสียง" aria-pressed="true">
+    🔊 เสียง
+  </button>
+
+  <main id="giftScene" class="scene">
+    <div class="bg-word-layer" aria-hidden="true">
+      <span class="bg-word bg-word-main">chompu</span>
+      <span class="bg-word bg-word-ghost">chompu</span>
+      <span class="bg-word bg-word-sparkle">✦ chompu ✦</span>
+    </div>
+
+    <div id="stickerLayer" class="sticker-layer" aria-hidden="true"></div>
+
+    <div class="center-stack">
+      <button id="giftBox" class="gift-box" type="button" aria-label="เปิดกล่องของขวัญ">
+        <svg viewBox="0 0 220 220" class="gift-svg" role="img" aria-label="กล่องของขวัญ">
+          <ellipse cx="110" cy="196" rx="64" ry="12" fill="rgba(170, 80, 115, 0.2)" />
+          <rect x="44" y="92" width="132" height="96" rx="16" fill="#f7b7cd" stroke="#e388a8" stroke-width="5" />
+          <rect x="100" y="92" width="20" height="96" fill="#e57a9f" />
+          <path d="M110 66 C86 30, 52 44, 68 74 C76 86, 98 84, 110 74 Z" fill="#e57a9f" stroke="#d4648b" stroke-width="4" />
+          <path d="M110 66 C134 30, 168 44, 152 74 C144 86, 122 84, 110 74 Z" fill="#e57a9f" stroke="#d4648b" stroke-width="4" />
+          <rect x="34" y="68" width="152" height="34" rx="12" fill="#f9c6d8" stroke="#e388a8" stroke-width="5" />
+          <rect x="100" y="68" width="20" height="34" fill="#e57a9f" />
+          <circle cx="110" cy="85" r="14" fill="#e57a9f" stroke="#d4648b" stroke-width="4" />
+        </svg>
+      </button>
+
+      <div class="caption-top">มีใจก็ลองเปิดดูวววว</div>
+      <div class="caption-sub">กดเล๊ยยกดซิ๊กดเถ๊อะะพรี่</div>
+    </div>
+  </main>
+
+  <section id="letterScene" class="scene hidden" aria-label="ซองจดหมาย">
+    <div class="letter-bg-pattern" aria-hidden="true"></div>
+
+    <div class="envelope-wrap">
+      <img id="letterCornerLeft" class="letter-corner letter-corner-left" alt="" aria-hidden="true" />
+      <img id="letterCornerRight" class="letter-corner letter-corner-right" alt="" aria-hidden="true" />
+
+      <button id="envelope" class="envelope" type="button" aria-label="เปิดซองจดหมาย">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="seal">♥</div>
+          <p class="envelope-text">กดเด่วนี้ไอหมีเนยย</p>
+        </div>
+      </button>
+
+      <article id="letterCard" class="letter-card hidden">
+        <div class="cat-wrap" aria-hidden="true">
+          <svg viewBox="0 0 180 150" class="cat-svg" role="img" aria-label="คาปิบาร่าน่ารัก">
+            <ellipse cx="90" cy="134" rx="46" ry="9" fill="rgba(122, 82, 60, 0.16)" />
+            <ellipse cx="48" cy="40" rx="14" ry="10" transform="rotate(-22 48 40)" fill="#b8845c" stroke="#6c4530" stroke-width="3.5" />
+            <ellipse cx="132" cy="40" rx="14" ry="10" transform="rotate(22 132 40)" fill="#b8845c" stroke="#6c4530" stroke-width="3.5" />
+            <rect x="34" y="36" width="112" height="92" rx="44" fill="#cfa078" stroke="#6c4530" stroke-width="4" />
+            <circle cx="90" cy="34" r="10" fill="#f7b7cd" stroke="#d4648b" stroke-width="2.5" />
+            <path d="M84 36 Q90 24 96 36 Z" fill="#e57a9f" />
+            <ellipse cx="56" cy="86" rx="10" ry="6" fill="#f5a9c4" opacity="0.72" />
+            <ellipse cx="124" cy="86" rx="10" ry="6" fill="#f5a9c4" opacity="0.72" />
+            <g id="capyEyes">
+              <ellipse cx="64" cy="72" rx="6.5" ry="5" fill="#432b20" />
+              <ellipse cx="116" cy="72" rx="6.5" ry="5" fill="#432b20" />
+              <circle cx="62" cy="70" r="2" fill="#fff" />
+              <circle cx="114" cy="70" r="2" fill="#fff" />
+            </g>
+            <rect x="68" y="76" width="44" height="30" rx="15" fill="#9d6d4c" stroke="#6c4530" stroke-width="3" />
+            <ellipse cx="90" cy="84" rx="10" ry="6.5" fill="#5c3b2c" />
+            <path id="capyMouth" d="M78 96 Q84 102 90 95 Q96 102 102 96" fill="none" stroke="#432b20" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <h2 id="letterTitle">จ่ะชมพู่</h2>
+        <p id="letterContent">ไอ้หมีเนยชั้นอยากเป็นเจ้าของเธอเเต่เธอจะให้ชั้นเป็นไหมม</p>
+        <div id="teaseText" class="tease-text" aria-live="polite"></div>
+
+        <div id="choiceArea" class="choice-area">
+          <button id="yesBtn" class="choice-btn yes-btn" type="button">เป็น</button>
+          <button id="noBtn" class="choice-btn no-btn" type="button">ไม่เป็น</button>
+        </div>
+
+        <div id="happyState" class="happy-state hidden">
+          <div class="happy-badge">ตกลงชั้นเป็นเจ้าของเธอละเนาะ ♥</div>
+          <p class="happy-sub">อย่าเปลี่ยนใจหละ!!!!!!!</p>
+          <div class="happy-mini-pics" aria-hidden="true">
+            <img id="happyPicLeft" class="happy-mini-pic" alt="" />
+            <img id="happyPicRight" class="happy-mini-pic" alt="" />
+          </div>
+          <div class="happy-actions">
+            <button id="copyProofBtn" class="secondary-btn" type="button">ก๊อปหลักฐาน</button>
+            <button id="retryQuestionBtn" class="secondary-btn" type="button">ลองกดใหม่</button>
+            <button id="backToGift" class="secondary-btn" type="button">กลับไปหน้ากล่อง</button>
+          </div>
+          <div id="copyStatus" class="copy-status" aria-live="polite"></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
